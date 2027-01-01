@@ -1,4 +1,4 @@
-# Node da linha 24 com correcoes de seguranca (24.22.3): o nixpkgs padrao do nixpacks 1.41 parou em 24.10.0.
-# Canal nixos-26.05 em 18/11/2026 (Node 24.22.3).
+# Node da linha 24 com correcoes de seguranca (24.24.0): o nixpkgs padrao do nixpacks 1.41 parou em 24.10.0.
+# Canal nixos-unstable em 31/12/2026 (Node 24.24.0). O nixos-26.05 ainda estava no 24.22.3.
 [phases.setup]
-nixpkgsArchive = 'f68407657ad294471eb4b2e65d193df26edf729f'
+nixpkgsArchive = '11059ad89cac3bcc4be50a035eeceb52e0545eec'
